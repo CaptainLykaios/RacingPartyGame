@@ -22,6 +22,7 @@ public class RacingPartyGameCplus : ModuleRules
 
 		PublicIncludePaths.AddRange(new string[] {
 			"RacingPartyGameCplus",
+			"RacingPartyGameCplus/Physics",
 			"RacingPartyGameCplus/SportsCar",
 			"RacingPartyGameCplus/OffroadCar",
 			"RacingPartyGameCplus/Variant_OffRoad",
